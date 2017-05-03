@@ -1,5 +1,5 @@
 
-​“Đàn gà con” là một bài thơ dành cho thiếu nhi của nhà thơ Phạm Hổ. Với ngôn từ ngộ nghĩnh, gần gũi, [url=http://truyencotichhay.com/tho-thieu-nhi/bai-tho-dan-ga-con-pham-ho/]bài thơ Đàn gà con[/url]​ đã mang tới hình ảnh gà mẹ và đàn gà con vô cùng đáng yêu và trở thành một tác phẩm thân thuộc với các bé.
+​“Đàn gà con” là một bài thơ dành cho thiếu nhi của nhà thơ Phạm Hổ. Với ngôn từ ngộ nghĩnh, gần gũi, bài thơ Đàn gà con đã mang tới hình ảnh gà mẹ và đàn gà con vô cùng đáng yêu và trở thành một tác phẩm thân thuộc với các bé.
 
 Chiều nay các bố mẹ về nhà nhớ đọc cho con nghe nhé:
 
@@ -61,4 +61,4 @@ Ngoài ra bố mẹ cũng có thể dạy con đếm từ 1 đến 10, dạy con
 
 Chỉ một bài thơ mà bé đã học được biết bao điều hay phải không ạ?!
 
-Đọc thêm: ​Thơ hay cho bé
+Nguồn: http://truyencotichhay.com/tho-thieu-nhi/bai-tho-dan-ga-con-pham-ho/
